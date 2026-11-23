@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updatedAt": "2026-11-16T13:59:50Z",
+  "version": 8,
+  "updatedAt": "2026-11-23T13:51:26Z",
   "disclaimer": "Figures here are background from public labeling and research descriptions. They are not medical advice, not a dose for you, and not a protocol. Approved medicines follow their own prescribing information. Many entries are unapproved, and human dosing is often not established. Commonly discussed ranges vary; verify independently.",
   "categories": [
     {
@@ -242,6 +242,7 @@
       "aliases": [
         "Ozempic",
         "Wegovy",
+        "Wegovy HD",
         "Rybelsus"
       ],
       "categories": [
@@ -249,8 +250,8 @@
       ],
       "summary": "A GLP-1 receptor agonist approved for type 2 diabetes and, in a separate product, chronic weight management.",
       "mechanism": "It slows gastric emptying, increases glucose-dependent insulin secretion, reduces glucagon, and reduces appetite. The oral tablet and the injections are different products.",
-      "researchStatus": "FDA-approved as Ozempic and Wegovy, each with its own indication and dose schedule. In the US, the oral product was rebranded from Rybelsus to Ozempic tablets in May 2026; the Rybelsus brand continues outside the US.",
-      "dosingNotes": "Labeled injectable schedules are once weekly and titrated. Ozempic labeling goes up to 2 mg weekly for diabetes. Wegovy labeling goes up to 2.4 mg weekly for weight management. The oral product (Ozempic tablets in the US, formerly Rybelsus) is a daily tablet with its own doses. Read the current prescribing information. Unlabeled vial doses are not those products.",
+      "researchStatus": "FDA-approved as Ozempic and Wegovy, each with its own indication and dose schedule. In March 2026, FDA approved Wegovy HD, a 7.2 mg once-weekly Wegovy injection for weight reduction and long-term maintenance in certain adults. In the US, the oral product was rebranded from Rybelsus to Ozempic tablets in May 2026; the Rybelsus brand continues outside the US.",
+      "dosingNotes": "Labeled injectable schedules are once weekly and titrated. Ozempic labeling goes up to 2 mg weekly for diabetes. Wegovy labeling goes up to 2.4 mg weekly for weight management, and in March 2026 FDA approved a higher 7.2 mg once-weekly Wegovy dose (Wegovy HD) for certain adults. The oral product (Ozempic tablets in the US, formerly Rybelsus) is a daily tablet with its own doses. Read the current prescribing information. Unlabeled vial doses are not those products.",
       "reconstitutionNotes": "Approved injections are prefilled pens, not a lyophilized vial you mix with bacteriostatic water. Ratios discussed for research vials are not standardized and are not the labeled presentation.",
       "halfLifeNotes": "About one week, which is why the injections are weekly. The oral product is still taken daily because absorption, not half-life, limits it.",
       "safetyNotes": "Labeling includes gastrointestinal effects, gallbladder disease, pancreatitis risk language, and a boxed warning about thyroid C-cell tumors from rodent data. In November 2026, FDA required all GLP-1 receptor agonist labels to add a Warnings and Precautions section on a potential increased risk of non-arteritic anterior ischemic optic neuropathy (NAION), a rare cause of sudden, painless vision loss in one eye. Not medical advice."
@@ -267,7 +268,7 @@
       ],
       "summary": "A dual GIP and GLP-1 receptor agonist.",
       "mechanism": "It activates both incretin receptors. Mounjaro is approved for type 2 diabetes and Zepbound for chronic weight management, among labeled uses that should be read from current prescribing information.",
-      "researchStatus": "FDA-approved as branded pens. Research vials are not those products.",
+      "researchStatus": "FDA-approved as branded pens. Research vials are not those products. In November 2026, JAMA published the phase 3 SURMOUNT-ADOLESCENTS trial in 160 adolescents aged 12 to 17 with obesity, or overweight with an obesity-related complication; over 72 weeks, BMI fell 18.5% with tirzepatide versus a 0.5% rise with placebo. Gastrointestinal effects were common, and 9.3% stopped because of adverse events. US approval remains for adults only; the trial is not a pediatric approval.",
       "dosingNotes": "Labeled treatment starts at 2.5 mg once weekly and steps up. The highest labeled maintenance dose is 15 mg once weekly. That schedule is in the prescribing information and is not a suggestion to use an unapproved vial.",
       "reconstitutionNotes": "Approved product is a prefilled pen. Bacteriostatic-water ratios for lyophilized research vials are not standardized and are not the labeled pen.",
       "halfLifeNotes": "About five days. Labeling still uses once-weekly injections.",
@@ -360,7 +361,7 @@
       "dosingNotes": "A human dose is not established. Commonly discussed ranges vary widely, including both injection and oral amounts. Verify independently. This is not a recommendation.",
       "reconstitutionNotes": "Listings often mention 5 mg or 10 mg vials. Bacteriostatic-water volumes are not standardized. Oral products are a different presentation. This is not a reconstitution instruction.",
       "halfLifeNotes": "Thought to be short. Once- or twice-daily discussion is common and is not the same as a measured human half-life. Confirm independently.",
-      "safetyNotes": "Limited human safety data. Theoretical concerns include unwanted blood-vessel growth. Quality of research-chemical supply is unverified. Not medical advice."
+      "safetyNotes": "Limited human safety data. Theoretical concerns include unwanted blood-vessel growth. Quality of research-chemical supply is unverified. On Nov 20, 2026, FDA posted a Greenwich Rx (Tomball, Texas) voluntary nationwide recall of specific lots of compounded sterile injections, including BPC-157, for potential lack of sterility assurance after an FDA inspection; the lots were dispensed Aug 10 to Sep 21, 2026, and no contamination or adverse events had been reported. Not medical advice."
     },
     {
       "id": "tb-500",
@@ -379,7 +380,7 @@
       "dosingNotes": "A human dose is not established. Commonly discussed ranges vary; verify independently. Do not copy a veterinary or animal dose.",
       "reconstitutionNotes": "Vials are often listed at 2 mg, 5 mg, or 10 mg. Dilution volumes are not standardized. This is not a reconstitution instruction.",
       "halfLifeNotes": "Not well established for the fragment in people. Weekly discussion is a forum pattern, not a measured schedule you should assume is correct.",
-      "safetyNotes": "Human safety is not established. Confusing it with full thymosin beta-4, or with thymosin alpha-1, is a common labeling problem. Not medical advice."
+      "safetyNotes": "Human safety is not established. Confusing it with full thymosin beta-4, or with thymosin alpha-1, is a common labeling problem. On Nov 20, 2026, FDA posted a Greenwich Rx (Tomball, Texas) voluntary nationwide recall of specific lots of compounded sterile injections, including TB-500 (as BPC-157/TB-500 combinations), for potential lack of sterility assurance after an FDA inspection; the lots were dispensed Aug 10 to Sep 21, 2026, and no contamination or adverse events had been reported. Not medical advice."
     },
     {
       "id": "ghk-cu",
@@ -397,7 +398,7 @@
       "dosingNotes": "Cosmetic concentrations are product-specific and topical. Injectable amounts discussed online vary and are not an approved dose. Verify independently.",
       "reconstitutionNotes": "Injectable listings often cite 50 mg or 100 mg vials. Bacteriostatic-water volumes are not standardized. Topical serums are not reconstituted the same way. This is not a reconstitution instruction.",
       "halfLifeNotes": "A practical injection interval is not established from cosmetic research. Confirm any cited half-life independently.",
-      "safetyNotes": "Copper load, injection-site irritation, and the gap between topical cosmetics and injection are the relevant caveats. Not medical advice."
+      "safetyNotes": "Copper load, injection-site irritation, and the gap between topical cosmetics and injection are the relevant caveats. On Nov 20, 2026, FDA posted a Greenwich Rx (Tomball, Texas) voluntary nationwide recall of specific lots of compounded sterile injections, including GHK-Cu (in BPC-157/TB-500 combinations), for potential lack of sterility assurance after an FDA inspection; the lots were dispensed Aug 10 to Sep 21, 2026, and no contamination or adverse events had been reported. Not medical advice."
     },
     {
       "id": "kpv",
@@ -416,7 +417,7 @@
       "dosingNotes": "Commonly discussed ranges vary, including oral and injectable mentions. Verify independently. There is no labeled dose.",
       "reconstitutionNotes": "Vial sizes in listings vary. Dilution is not standardized. This is not a reconstitution instruction.",
       "halfLifeNotes": "Not established for a human schedule. Short peptides are often discussed as daily. That is not a measured half-life.",
-      "safetyNotes": "Human safety data are minimal. Not medical advice."
+      "safetyNotes": "Human safety data are minimal. On Nov 20, 2026, FDA posted a Greenwich Rx (Tomball, Texas) voluntary nationwide recall of specific lots of compounded sterile injections, including KPV (in BPC-157/TB-500 combinations), for potential lack of sterility assurance after an FDA inspection; the lots were dispensed Aug 10 to Sep 21, 2026, and no contamination or adverse events had been reported. Not medical advice."
     },
     {
       "id": "selank",
@@ -716,6 +717,62 @@
       "reconstitutionNotes": "The approved product is a prefilled autoinjector, not a vial for reconstitution. Research-vial versions, if any, are not the approved product. This is not a reconstitution instruction.",
       "halfLifeNotes": "Designed for once-weekly injection. A precise half-life should come from the labeling or the sponsor's publications.",
       "safetyNotes": "Gastrointestinal effects are expected from the GLP-1 class. Class warnings and contraindications are in the labeling. Not medical advice."
+    },
+    {
+      "id": "avexitide",
+      "name": "Avexitide",
+      "aliases": [
+        "Exendin (9-39)",
+        "Exendin 9-39"
+      ],
+      "categories": [
+        "metabolic"
+      ],
+      "summary": "An investigational GLP-1 receptor antagonist from Amylyx Pharmaceuticals, studied for post-bariatric hypoglycemia.",
+      "mechanism": "It blocks the GLP-1 receptor on pancreatic beta cells instead of activating it. After gastric bypass, an exaggerated GLP-1 response can drive excess insulin and low blood sugar; blocking that signal is meant to blunt it. It works in the opposite direction from semaglutide or tirzepatide and is not a weight-loss drug.",
+      "researchStatus": "Investigational. Not FDA-approved. In November 2026, Amylyx reported the 78-participant phase 3 LUCIDITY trial in post-bariatric hypoglycemia after Roux-en-Y gastric bypass: it met its primary endpoint, cutting the rate of Level 2 and 3 hypoglycemic events by 55% versus placebo over 16 weeks. FDA has granted Breakthrough Therapy and Orphan Drug designations, and Amylyx has said it plans an NDA submission by the end of 2026.",
+      "dosingNotes": "No approved label in the US. The trial used a fixed once-daily subcutaneous regimen; details belong in the sponsor's publications. This is not a dose for you and not a recommendation.",
+      "reconstitutionNotes": "No approved product. Research-vial versions, if any, are not the trial drug. This is not a reconstitution instruction.",
+      "halfLifeNotes": "Phase 3 used once-daily injection. A precise human half-life should come from the sponsor's publications.",
+      "safetyNotes": "In LUCIDITY, adverse events were mainly gastrointestinal and injection-site reactions, generally mild to moderate, with no treatment-related serious adverse events reported. Unapproved. Not medical advice."
+    },
+    {
+      "id": "mazdutide",
+      "name": "Mazdutide",
+      "aliases": [
+        "IBI362",
+        "LY3305677",
+        "Xinermei"
+      ],
+      "categories": [
+        "metabolic"
+      ],
+      "summary": "A once-weekly dual GLP-1 and glucagon receptor agonist, approved in China as Xinermei.",
+      "mechanism": "An oxyntomodulin analog. GLP-1 activity addresses appetite and glucose; glucagon-receptor activity is studied for energy expenditure and liver fat. It is not survodutide, retatrutide, or tirzepatide.",
+      "researchStatus": "Approved by China's National Medical Products Administration in June 2025 for chronic weight management in adults with obesity, or overweight with a weight-related condition, and later in 2025 for glycemic control in type 2 diabetes. Innovent holds the China rights; Eli Lilly holds rights elsewhere. In the phase 3 GLORY-1 trial, average weight loss at 48 weeks was about 12% and 14.8% on the two studied doses versus 0.5% on placebo. A higher-dose application was accepted for review in China in November 2025. Not FDA-approved.",
+      "dosingNotes": "No approved label in the US; not a recommendation. Approved strengths and the titration schedule belong to the Chinese labeling. This is not a dose for you.",
+      "reconstitutionNotes": "The approved product is a prefilled injection, not a vial for reconstitution. Research-vial versions, if any, are not the approved product. This is not a reconstitution instruction.",
+      "halfLifeNotes": "Designed for once-weekly injection. A precise half-life should come from the labeling or the sponsor's publications.",
+      "safetyNotes": "Gastrointestinal effects are expected from the GLP-1 class. Class warnings and contraindications are in the Chinese labeling. Not medical advice."
+    },
+    {
+      "id": "ecnoglutide",
+      "name": "Ecnoglutide",
+      "aliases": [
+        "XW003",
+        "Xianweiying",
+        "Xianyida"
+      ],
+      "categories": [
+        "metabolic"
+      ],
+      "summary": "A once-weekly GLP-1 receptor agonist from Sciwind Biosciences, approved in China in 2026 for type 2 diabetes and weight management.",
+      "mechanism": "A GLP-1 receptor agonist that its developer describes as cAMP-signaling biased. Like other GLP-1 agonists, it reduces appetite and slows gastric emptying. It is not semaglutide.",
+      "researchStatus": "Approved by China's National Medical Products Administration in early 2026 for type 2 diabetes (as Xianyida) and in March 2026 for chronic weight management in adults with overweight or obesity (as Xianweiying). Pfizer holds commercial rights in China under a 2026 deal with Sciwind. In a 48-week trial, the highest dose produced about 15.4% average weight loss. Not FDA-approved.",
+      "dosingNotes": "No approved label in the US; not a recommendation. Approved strengths and the titration schedule belong to the Chinese labeling. This is not a dose for you.",
+      "reconstitutionNotes": "The approved product is a prefilled injection, not a vial for reconstitution. Research-vial versions, if any, are not the approved product. This is not a reconstitution instruction.",
+      "halfLifeNotes": "Designed for once-weekly injection. A precise half-life should come from the labeling or the sponsor's publications.",
+      "safetyNotes": "Gastrointestinal effects are expected from the GLP-1 class. Class warnings and contraindications are in the Chinese labeling. Not medical advice."
     }
   ]
 }
