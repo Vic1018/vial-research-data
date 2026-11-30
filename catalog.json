@@ -1,6 +1,6 @@
 {
-  "version": 8,
-  "updatedAt": "2026-11-23T13:51:26Z",
+  "version": 9,
+  "updatedAt": "2026-11-30T13:51:31Z",
   "disclaimer": "Figures here are background from public labeling and research descriptions. They are not medical advice, not a dose for you, and not a protocol. Approved medicines follow their own prescribing information. Many entries are unapproved, and human dosing is often not established. Commonly discussed ranges vary; verify independently.",
   "categories": [
     {
@@ -243,14 +243,15 @@
         "Ozempic",
         "Wegovy",
         "Wegovy HD",
-        "Rybelsus"
+        "Rybelsus",
+        "Wegovy pill"
       ],
       "categories": [
         "metabolic"
       ],
       "summary": "A GLP-1 receptor agonist approved for type 2 diabetes and, in a separate product, chronic weight management.",
       "mechanism": "It slows gastric emptying, increases glucose-dependent insulin secretion, reduces glucagon, and reduces appetite. The oral tablet and the injections are different products.",
-      "researchStatus": "FDA-approved as Ozempic and Wegovy, each with its own indication and dose schedule. In March 2026, FDA approved Wegovy HD, a 7.2 mg once-weekly Wegovy injection for weight reduction and long-term maintenance in certain adults. In the US, the oral product was rebranded from Rybelsus to Ozempic tablets in May 2026; the Rybelsus brand continues outside the US.",
+      "researchStatus": "FDA-approved as Ozempic and Wegovy, each with its own indication and dose schedule. In March 2026, FDA approved Wegovy HD, a 7.2 mg once-weekly Wegovy injection for weight reduction and long-term maintenance in certain adults. In the US, the oral product was rebranded from Rybelsus to Ozempic tablets in May 2026; the Rybelsus brand continues outside the US. A once-daily oral Wegovy tablet (the Wegovy pill) was FDA-approved for weight management in December 2025 and authorized in the EU in July 2026. In November 2026, the phase 3 STEP Young trial in 167 children aged 6 to under 12 with obesity was published in the New England Journal of Medicine; at 68 weeks, BMI fell 13.5% with weekly semaglutide versus a 2.7% rise with placebo, with gastrointestinal effects most common. Semaglutide is not approved in the US for children under 12; the trial is not a pediatric approval.",
       "dosingNotes": "Labeled injectable schedules are once weekly and titrated. Ozempic labeling goes up to 2 mg weekly for diabetes. Wegovy labeling goes up to 2.4 mg weekly for weight management, and in March 2026 FDA approved a higher 7.2 mg once-weekly Wegovy dose (Wegovy HD) for certain adults. The oral product (Ozempic tablets in the US, formerly Rybelsus) is a daily tablet with its own doses. Read the current prescribing information. Unlabeled vial doses are not those products.",
       "reconstitutionNotes": "Approved injections are prefilled pens, not a lyophilized vial you mix with bacteriostatic water. Ratios discussed for research vials are not standardized and are not the labeled presentation.",
       "halfLifeNotes": "About one week, which is why the injections are weekly. The oral product is still taken daily because absorption, not half-life, limits it.",
@@ -272,7 +273,7 @@
       "dosingNotes": "Labeled treatment starts at 2.5 mg once weekly and steps up. The highest labeled maintenance dose is 15 mg once weekly. That schedule is in the prescribing information and is not a suggestion to use an unapproved vial.",
       "reconstitutionNotes": "Approved product is a prefilled pen. Bacteriostatic-water ratios for lyophilized research vials are not standardized and are not the labeled pen.",
       "halfLifeNotes": "About five days. Labeling still uses once-weekly injections.",
-      "safetyNotes": "Gastrointestinal effects are common. Labeling includes gallbladder, pancreatitis, and thyroid C-cell tumor warning language similar to other incretin drugs. In November 2026, FDA required all GLP-1 receptor agonist labels to add a Warnings and Precautions section on a potential increased risk of non-arteritic anterior ischemic optic neuropathy (NAION), a rare cause of sudden, painless vision loss in one eye. Not medical advice."
+      "safetyNotes": "Gastrointestinal effects are common. Labeling includes gallbladder, pancreatitis, and thyroid C-cell tumor warning language similar to other incretin drugs. In November 2026, FDA required all GLP-1 receptor agonist labels to add a Warnings and Precautions section on a potential increased risk of non-arteritic anterior ischemic optic neuropathy (NAION), a rare cause of sudden, painless vision loss in one eye. In November 2026, EMA's CHMP adopted a direct healthcare professional communication for Mounjaro on reduced reliability of oral contraceptives: people using an oral contraceptive are advised to add a barrier method for 4 weeks after starting tirzepatide and after each dose increase, or to switch to a non-oral method. Not medical advice."
     },
     {
       "id": "liraglutide",
@@ -321,7 +322,7 @@
       ],
       "summary": "An investigational dual agonist at the GLP-1 and glucagon receptors.",
       "mechanism": "GLP-1 activity addresses appetite and glucose. Glucagon-receptor activity is being studied for energy expenditure and liver fat. It is not retatrutide and it is not tirzepatide.",
-      "researchStatus": "Investigational, developed by Boehringer Ingelheim. Not FDA-approved. Phase 3 SYNCHRONIZE results presented in 2026, including SYNCHRONIZE-2 in people with type 2 diabetes, showed weight loss over placebo. In November 2026, the phase 3 SYNCHRONIZE-CVOT cardiovascular safety trial was presented at the American Heart Association meeting and published in The Lancet; it met its primary endpoint, showing no increase in major adverse cardiovascular events versus placebo. Boehringer Ingelheim has said it is preparing regulatory submissions. It remains unapproved.",
+      "researchStatus": "Investigational, developed by Boehringer Ingelheim. Not FDA-approved. Phase 3 SYNCHRONIZE results presented in 2026, including SYNCHRONIZE-2 in people with type 2 diabetes, showed weight loss over placebo. In November 2026, the phase 3 SYNCHRONIZE-CVOT cardiovascular safety trial was presented at the American Heart Association meeting and published in The Lancet; it met its primary endpoint, showing no increase in major adverse cardiovascular events versus placebo. Boehringer Ingelheim has said the registrational obesity program is complete and that it plans global regulatory submissions in 2027. It remains unapproved.",
       "dosingNotes": "Phase 2 work used once-weekly subcutaneous injections with titration. Exact arms belong in the papers. Commonly discussed ranges vary; verify independently. Not a recommendation.",
       "reconstitutionNotes": "No approved vial. Research dilutions are not standardized. This is not a reconstitution instruction.",
       "halfLifeNotes": "Trial designs use once-weekly dosing. A precise half-life should come from the sponsor's publications.",
