@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "updatedAt": "2026-11-30T13:51:31Z",
+  "version": 10,
+  "updatedAt": "2026-11-30T15:45:10Z",
   "disclaimer": "Figures here are background from public labeling and research descriptions. They are not medical advice, not a dose for you, and not a protocol. Approved medicines follow their own prescribing information. Many entries are unapproved, and human dosing is often not established. Commonly discussed ranges vary; verify independently.",
   "categories": [
     {
@@ -774,6 +774,28 @@
       "reconstitutionNotes": "The approved product is a prefilled injection, not a vial for reconstitution. Research-vial versions, if any, are not the approved product. This is not a reconstitution instruction.",
       "halfLifeNotes": "Designed for once-weekly injection. A precise half-life should come from the labeling or the sponsor's publications.",
       "safetyNotes": "Gastrointestinal effects are expected from the GLP-1 class. Class warnings and contraindications are in the Chinese labeling. Not medical advice."
+    },
+    {
+      "id": "cbl-514",
+      "name": "CBL-514",
+      "aliases": [
+        "CBL514",
+        "CBL-514D",
+        "CBL-0301",
+        "CBL-0302",
+        "SUPREME-01",
+        "SUPREME-02"
+      ],
+      "categories": [
+        "fat-loss"
+      ],
+      "summary": "An investigational injectable small molecule from Caliway Biopharmaceuticals (Taiwan), not a peptide. It is being studied for localized fat reduction. It is not approved anywhere.",
+      "mechanism": "Caliway describes it as a first-in-class 505(b)(1) injection that selectively induces adipocyte apoptosis at the injection site to reduce subcutaneous fat, without causing necrosis or damage to surrounding tissue.",
+      "researchStatus": "Not a peptide. Investigational and not approved for marketing in any country; Caliway stated on Oct 30, 2026 that it is not commercially available and that online offers to sell it are unauthorized. For abdominal subcutaneous fat, two global pivotal Phase 3 trials are recruiting: SUPREME-01 (CBL-0301, NCT07140939) dosed its first patient on Sept 23, 2026, with estimated primary completion in July 2027 (ClinicalTrials.gov); SUPREME-02 (CBL-0302, NCT07526974) began enrollment on Oct 29, 2026, with estimated primary completion in August 2027. Each plans about 320 adults in the United States and Canada. The US FDA cleared the SUPREME-02 IND after a 30-day review that ended May 18, 2026. Caliway says earlier Phase 2b studies CBL-0204 and CBL-0205 met their primary endpoints. Taiwan's TFDA approved the Asia-Pacific Phase 2 study CBL-0206 on May 19, 2026; Caliway said on Oct 29, 2026 that it is enrolling in Taiwan and Australia. China's NMPA CDE cleared a China ethnicity and pharmacokinetics study (CBL-0102) on Nov 6, 2026, with enrollment expected in December 2026. For cellulite (edematous fibrosclerotic panniculopathy), the Phase 2 CBL-0201EFP study (NCT05632926 and NCT05836779) met its primary and secondary endpoints in Caliway's April 25, 2024 readout; no Phase 3 cellulite trial was announced in Caliway's 2026 news through Nov 6, 2026. For Dercum's disease, a separate formulation (CBL-514D) received FDA Fast Track designation on Feb 15, 2024 and Orphan Drug Designation on March 4, 2024. The placebo-controlled Phase 2 trial CBL-0202DD (NCT06303570) completed in April 2026 (19 participants). Caliway reported on Sept 21, 2026 that the primary pain-reduction endpoint was met (mean 3.1-point reduction versus 1.9 with placebo at week 20 in the full analysis set, p=0.005), with no drug-related serious adverse events. No Dercum's Phase 3 trial had been announced in the sources reviewed.",
+      "dosingNotes": "There is no approved dose. The Phase 3 abdominal-fat trials administer a ready-to-use injection, up to four treatments given once every four weeks. Those are investigational schedules, not a recommendation.",
+      "reconstitutionNotes": "Not a peptide vial and not a product for reconstitution. Caliway's trials use a ready-to-use injectable solution. The company has warned that online offers to sell CBL-514 are unauthorized.",
+      "halfLifeNotes": "A human half-life for labeled use is not established; this is still an investigational drug. Confirm any cited figure in a primary source.",
+      "safetyNotes": "Still investigational. Caliway has reported mostly mild-to-moderate injection-site reactions in completed trials and no drug-related serious adverse events in the CBL-0202DD Dercum's Phase 2 readout. That is not a completed safety review and not approval. Do not buy or use unauthorized products sold as CBL-514. Not medical advice."
     }
   ]
 }
