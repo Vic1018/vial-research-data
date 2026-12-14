@@ -1,6 +1,6 @@
 {
-  "version": 11,
-  "updatedAt": "2026-12-07T13:47:47Z",
+  "version": 12,
+  "updatedAt": "2026-12-14T14:15:56Z",
   "disclaimer": "Figures here are background from public labeling and research descriptions. They are not medical advice, not a dose for you, and not a protocol. Approved medicines follow their own prescribing information. Many entries are unapproved, and human dosing is often not established. Commonly discussed ranges vary; verify independently.",
   "categories": [
     {
@@ -81,7 +81,7 @@
       ],
       "summary": "A selective ghrelin-receptor agonist studied as a growth-hormone secretagogue.",
       "mechanism": "It stimulates growth-hormone release from the pituitary. In preclinical comparisons it produced less cortisol and prolactin rise than older ghrelin mimetics such as GHRP-2 and GHRP-6. It is not a GHRH analog.",
-      "researchStatus": "Not an FDA-approved medicine. Human therapeutic dosing is not established by a labeling authority.",
+      "researchStatus": "Not an FDA-approved medicine. Human therapeutic dosing is not established by a labeling authority. A proposed rule that FDA scheduled for Federal Register publication on Dec 15, 2026 (docket FDA-2018-N-4845; 60-day comment period) proposes not to include ipamorelin on the 503A bulks list, citing limited characterization, immunogenicity concerns for an injectable peptide, limited evidence of effectiveness for the proposed uses, and nonclinical toxicity data too limited to judge safety. It is a proposal, not a final decision, and it does not make the substance an approved drug.",
       "dosingNotes": "Commonly discussed ranges vary and are often described in the hundreds of micrograms, once or more per day. Those figures are not a labeled dose. Verify independently.",
       "reconstitutionNotes": "Vials discussed in research-chemical listings are often 2 mg, 5 mg, or 10 mg. Bacteriostatic-water volumes are not standardized. This is not a reconstitution instruction.",
       "halfLifeNotes": "Commonly cited around 2 hours. Confirm in a primary source before relying on that figure. Discussions often pair it with a short-acting GHRH analog; pairing is a forum pattern, not evidence of a required schedule.",
@@ -101,7 +101,7 @@
       ],
       "summary": "A short-acting modified growth hormone-releasing hormone fragment. Distinct from CJC-1295 with DAC.",
       "mechanism": "It is GRF(1-29) with amino-acid substitutions intended to slow enzymatic breakdown, so it still acts as a GHRH analog. Without the drug-affinity complex it does not bind albumin for a multi-day effect.",
-      "researchStatus": "Not an FDA-approved medicine. It is often confused with the long-acting DAC form in casual writing.",
+      "researchStatus": "Not an FDA-approved medicine. It is often confused with the long-acting DAC form in casual writing. A proposed rule that FDA scheduled for Federal Register publication on Dec 15, 2026 (docket FDA-2018-N-4845; 60-day comment period) proposes not to include CJC-1295-related substances, including the form without DAC on the 503A bulks list, citing limited characterization, immunogenicity concerns for an injectable peptide, and the risk of mixing up the DAC and no-DAC forms. It is a proposal, not a final decision, and it does not make the substance an approved drug.",
       "dosingNotes": "Commonly discussed ranges vary, frequently in the microgram range and more than once daily because the effect is brief. Those figures are not a labeled dose. Verify independently.",
       "reconstitutionNotes": "Commonly discussed vial sizes include 2 mg and 5 mg. Bacteriostatic-water volumes are not standardized. This is not a reconstitution instruction.",
       "halfLifeNotes": "Commonly cited near 30 minutes. That is why it is discussed as a short pulse rather than a weekly drug. Confirm independently.",
@@ -120,11 +120,11 @@
       ],
       "summary": "A GHRH analog attached to a drug-affinity complex that binds albumin and prolongs the effect.",
       "mechanism": "The peptide stimulates GHRH receptors. The affinity complex keeps it in circulation, so growth hormone and IGF-1 can stay elevated for days after a dose rather than for minutes.",
-      "researchStatus": "Not an FDA-approved medicine. A 2006 pharmacokinetic study in people reported a half-life of about 6 to 8 days and sustained GH and IGF-1 elevation after single doses.",
+      "researchStatus": "Not an FDA-approved medicine. A 2006 pharmacokinetic study in people reported a half-life of about 6 to 8 days and sustained GH and IGF-1 elevation after single doses. A proposed rule that FDA scheduled for Federal Register publication on Dec 15, 2026 (docket FDA-2018-N-4845; 60-day comment period) proposes not to include CJC-1295-related substances, including the DAC form on the 503A bulks list, citing limited characterization, immunogenicity concerns for an injectable peptide, and nonclinical injection-site and genotoxicity signals. It is a proposal, not a final decision, and it does not make the substance an approved drug.",
       "dosingNotes": "That study used single subcutaneous doses scaled to body weight. It was a pharmacology study, not a regimen to copy. Commonly discussed schedules vary; verify independently. This is not a recommendation.",
       "reconstitutionNotes": "Research vials are often discussed at 2 mg or 5 mg. Dilution volumes are not standardized. This is not a reconstitution instruction. Do not assume it is interchangeable with the no-DAC fragment.",
       "halfLifeNotes": "About 6 to 8 days in the 2006 pharmacokinetic study. Weekly or less frequent discussion follows from that long half-life, unlike Mod GRF 1-29.",
-      "safetyNotes": "Prolonged GH and IGF-1 elevation is a different risk profile from a brief pulse. The research record is small. In October 2026, a coroner in Victoria, Australia, found that a man died of anaphylaxis after self-injecting compounded CJC-1295 with ipamorelin, at double his prescribed amount, and recommended that the TGA review these peptides. Reports did not specify the DAC or no-DAC form. One case does not measure overall risk. Not medical advice."
+      "safetyNotes": "Prolonged GH and IGF-1 elevation is a different risk profile from a brief pulse. The research record is small. In October 2026, a coroner in Victoria, Australia, found that a man died of anaphylaxis after self-injecting compounded CJC-1295 with ipamorelin, at double his prescribed amount, and recommended that the TGA review these peptides. Reports did not specify the DAC or no-DAC form. One case does not measure overall risk. In its Dec 2026 proposed-rule review, FDA described nonclinical findings of injection-site hemorrhage, inflammation, and necrosis in rats and dogs and genotoxic signals in laboratory and animal studies; these are not measured human risks. Not medical advice."
     },
     {
       "id": "sermorelin",
@@ -213,11 +213,11 @@
       ],
       "summary": "An oral, non-peptide ghrelin-receptor agonist. Included because it is discussed beside injectable secretagogues.",
       "mechanism": "It activates the ghrelin receptor and raises growth hormone and IGF-1. It is taken by mouth, so there is no vial to reconstitute.",
-      "researchStatus": "Not FDA-approved. Clinical studies have explored it for growth-hormone deficiency, older adults, and other settings. It has not become an approved drug.",
+      "researchStatus": "Not FDA-approved. Clinical studies have explored it for growth-hormone deficiency, older adults, and other settings. It has not become an approved drug. A proposed rule that FDA scheduled for Federal Register publication on Dec 15, 2026 (docket FDA-2018-N-4845; 60-day comment period) proposes not to include ibutamoren mesylate on the 503A bulks list, citing limited characterization, a lack of demonstrated clinical benefit for the proposed uses, and clinical safety concerns. It is a proposal, not a final decision, and it does not make the substance an approved drug.",
       "dosingNotes": "Published studies have used once-daily oral doses on the order of 10 mg to 25 mg. Those are trial doses, not a suggestion. Commonly discussed ranges outside the papers vary; verify independently.",
       "reconstitutionNotes": "Not a peptide vial. It is discussed as an oral liquid or capsule. Do not treat a research liquid concentration as a labeled product.",
       "halfLifeNotes": "Long enough for once-daily oral dosing. A figure near 24 hours is commonly cited. Confirm in a primary source.",
-      "safetyNotes": "Appetite increase, water retention, and effects on glucose and insulin are the findings most often reported from studies. Not medical advice."
+      "safetyNotes": "Appetite increase, water retention, and effects on glucose and insulin are the findings most often reported from studies. FDA's Dec 2026 proposed-rule review lists hyperglycemia, liver enzyme elevations, edema and fluid overload, and congestive heart failure in older people recovering from hip fracture among the safety concerns from clinical studies. Not medical advice."
     },
     {
       "id": "retatrutide",
@@ -305,7 +305,7 @@
       ],
       "summary": "A long-acting amylin analog studied alone and together with semaglutide. The combination is often called CagriSema.",
       "mechanism": "Amylin agonism slows gastric emptying and reduces appetite through a different receptor from GLP-1. Combination trials pair it with semaglutide.",
-      "researchStatus": "Investigational. Not FDA-approved as a single agent or as the combination. Novo Nordisk filed a New Drug Application for CagriSema for weight management in December 2025, and an FDA decision is expected in late 2026. In November 2026, full results of the phase 3 REDEFINE 9 trial of lower CagriSema doses were presented at ObesityWeek and published in The Lancet Diabetes & Endocrinology, reporting greater weight loss than placebo. As of mid-November 2026, no FDA decision had been announced. Filing is not approval.",
+      "researchStatus": "Investigational. Not FDA-approved as a single agent or as the combination. Novo Nordisk filed a New Drug Application for CagriSema for weight management in December 2025, and an FDA decision is expected in late 2026. In November 2026, full results of the phase 3 REDEFINE 9 trial of lower CagriSema doses were presented at ObesityWeek and published in The Lancet Diabetes & Endocrinology, reporting greater weight loss than placebo. As of Dec 10, 2026, Novo Nordisk was still awaiting the FDA decision and no approval had been announced. Filing is not approval.",
       "dosingNotes": "Published trials have used once-weekly subcutaneous doses in the low milligram range, with titration. Read the trial papers for the exact arms. Commonly discussed ranges outside those papers vary; verify independently. Not a recommendation.",
       "reconstitutionNotes": "No approved presentation. Research-vial dilutions are not standardized. This is not a reconstitution instruction.",
       "halfLifeNotes": "Designed for once-weekly dosing. Use the papers rather than a forum half-life.",
@@ -546,7 +546,7 @@
       ],
       "summary": "A short fragment of kisspeptin, a hormone that stimulates GnRH release.",
       "mechanism": "Kisspeptin neurons drive the reproductive axis. The 10-amino-acid fragment has been used in clinical research on hormone pulses, puberty, and reproductive function.",
-      "researchStatus": "An investigational and research tool. Not an FDA-approved therapeutic.",
+      "researchStatus": "An investigational and research tool. Not an FDA-approved therapeutic. A proposed rule that FDA scheduled for Federal Register publication on Dec 15, 2026 (docket FDA-2018-N-4845; 60-day comment period) proposes not to include kisspeptin-10 on the 503A bulks list, citing limited characterization, immunogenicity concerns for an injectable peptide, and a lack of safety data for the proposed use. It is a proposal, not a final decision, and it does not make the substance an approved drug.",
       "dosingNotes": "Published infusions and injections use study-specific amounts, often intravenous. Those protocols are not a home dose. Commonly discussed ranges vary; verify independently.",
       "reconstitutionNotes": "Research vials are a different setting from a controlled infusion study. Dilution is not standardized. This is not a reconstitution instruction.",
       "halfLifeNotes": "Short. Study schedules are often infusions or brief injections, not a weekly depot.",
@@ -601,11 +601,11 @@
       ],
       "summary": "A modified fragment of human growth hormone covering residues 176-191, studied for fat metabolism.",
       "mechanism": "The fragment was designed to keep a lipolytic region of growth hormone without the growth-promoting effects of the full hormone. Trial results did not turn it into an approved obesity drug. It is not identical to unmodified fragment 176-191.",
-      "researchStatus": "Not FDA-approved. Obesity and cartilage studies exist. It has also drawn regulatory warnings when sold as a supplement.",
+      "researchStatus": "Not FDA-approved. Obesity and cartilage studies exist. It has also drawn regulatory warnings when sold as a supplement. A proposed rule that FDA scheduled for Federal Register publication on Dec 15, 2026 (docket FDA-2018-N-4845; 60-day comment period) proposes not to include AOD-9604 on the 503A bulks list, citing limited characterization of the substance, immunogenicity concerns for an injectable peptide, and nonclinical safety signals (bone effects in rats, possible liver effects in monkeys, and equivocal genotoxicity results). It is a proposal, not a final decision, and it does not make the substance an approved drug.",
       "dosingNotes": "Trial doses should be read from the papers. Commonly discussed daily microgram or milligram ranges vary; verify independently. Not a recommendation.",
       "reconstitutionNotes": "Research vials are often listed at 2 mg or 5 mg. Oral and injectable forms are both discussed and are not interchangeable. Dilution is not standardized.",
       "halfLifeNotes": "Often discussed as a daily compound. A precise half-life should come from a paper, not a product page.",
-      "safetyNotes": "It is not an approved weight-loss medicine. Confusing it with full growth hormone, or with unmodified fragment 176-191, matters. Not medical advice."
+      "safetyNotes": "It is not an approved weight-loss medicine. Confusing it with full growth hormone, or with unmodified fragment 176-191, matters. FDA's Dec 2026 proposed-rule review says available nonclinical studies are too limited to judge safety and that clinical safety information is limited. Not medical advice."
     },
     {
       "id": "fragment-176-191",
@@ -658,7 +658,7 @@
       ],
       "summary": "A thymic peptide used in several countries as an immune modulator, including for chronic hepatitis B.",
       "mechanism": "It is thought to support T-cell and dendritic-cell function. It is not thymosin beta-4 and not TB-500.",
-      "researchStatus": "Marketed as Zadaxin in a number of countries. It is not an FDA-approved drug in the United States.",
+      "researchStatus": "Marketed as Zadaxin in a number of countries. It is not an FDA-approved drug in the United States. A proposed rule that FDA scheduled for Federal Register publication on Dec 15, 2026 (docket FDA-2018-N-4845; 60-day comment period) proposes not to include thymosin alpha-1 on the 503A bulks list, citing immunogenicity concerns for an injectable peptide, open formulation questions, and nonclinical data too limited to judge safety; the review also notes that most clinical studies found it well tolerated. It is a proposal, not a final decision, and it does not make the substance an approved drug.",
       "dosingNotes": "Zadaxin labeling outside the United States describes 1.6 mg subcutaneously, often twice a week in hepatitis B regimens. That is foreign product labeling, not a US approval and not a suggestion to import or compound it.",
       "reconstitutionNotes": "Zadaxin is supplied as a 1.6 mg lyophilized vial with its own diluent directions. Other vials are not that product. Follow a real package insert only for that product, and do not invent a ratio here.",
       "halfLifeNotes": "The foreign label uses an intermittent subcutaneous schedule rather than a daily one. Confirm the interval in the current package insert.",
