@@ -1,6 +1,6 @@
 {
-  "version": 12,
-  "updatedAt": "2026-12-14T14:15:56Z",
+  "version": 13,
+  "updatedAt": "2026-12-21T14:58:42Z",
   "disclaimer": "Figures here are background from public labeling and research descriptions. They are not medical advice, not a dose for you, and not a protocol. Approved medicines follow their own prescribing information. Many entries are unapproved, and human dosing is often not established. Commonly discussed ranges vary; verify independently.",
   "categories": [
     {
@@ -81,7 +81,7 @@
       ],
       "summary": "A selective ghrelin-receptor agonist studied as a growth-hormone secretagogue.",
       "mechanism": "It stimulates growth-hormone release from the pituitary. In preclinical comparisons it produced less cortisol and prolactin rise than older ghrelin mimetics such as GHRP-2 and GHRP-6. It is not a GHRH analog.",
-      "researchStatus": "Not an FDA-approved medicine. Human therapeutic dosing is not established by a labeling authority. A proposed rule that FDA scheduled for Federal Register publication on Dec 15, 2026 (docket FDA-2018-N-4845; 60-day comment period) proposes not to include ipamorelin on the 503A bulks list, citing limited characterization, immunogenicity concerns for an injectable peptide, limited evidence of effectiveness for the proposed uses, and nonclinical toxicity data too limited to judge safety. It is a proposal, not a final decision, and it does not make the substance an approved drug.",
+      "researchStatus": "Not an FDA-approved medicine. Human therapeutic dosing is not established by a labeling authority. A proposed rule published in the Federal Register on Dec 15, 2026 (91 FR 82916; docket FDA-2018-N-4845), with comments due by Feb 16, 2027, proposes not to include ipamorelin on the 503A bulks list, citing limited characterization, immunogenicity concerns for an injectable peptide, limited evidence of effectiveness for the proposed uses, and nonclinical toxicity data too limited to judge safety. It is a proposal, not a final decision, and it does not make the substance an approved drug.",
       "dosingNotes": "Commonly discussed ranges vary and are often described in the hundreds of micrograms, once or more per day. Those figures are not a labeled dose. Verify independently.",
       "reconstitutionNotes": "Vials discussed in research-chemical listings are often 2 mg, 5 mg, or 10 mg. Bacteriostatic-water volumes are not standardized. This is not a reconstitution instruction.",
       "halfLifeNotes": "Commonly cited around 2 hours. Confirm in a primary source before relying on that figure. Discussions often pair it with a short-acting GHRH analog; pairing is a forum pattern, not evidence of a required schedule.",
@@ -101,7 +101,7 @@
       ],
       "summary": "A short-acting modified growth hormone-releasing hormone fragment. Distinct from CJC-1295 with DAC.",
       "mechanism": "It is GRF(1-29) with amino-acid substitutions intended to slow enzymatic breakdown, so it still acts as a GHRH analog. Without the drug-affinity complex it does not bind albumin for a multi-day effect.",
-      "researchStatus": "Not an FDA-approved medicine. It is often confused with the long-acting DAC form in casual writing. A proposed rule that FDA scheduled for Federal Register publication on Dec 15, 2026 (docket FDA-2018-N-4845; 60-day comment period) proposes not to include CJC-1295-related substances, including the form without DAC on the 503A bulks list, citing limited characterization, immunogenicity concerns for an injectable peptide, and the risk of mixing up the DAC and no-DAC forms. It is a proposal, not a final decision, and it does not make the substance an approved drug.",
+      "researchStatus": "Not an FDA-approved medicine. It is often confused with the long-acting DAC form in casual writing. A proposed rule published in the Federal Register on Dec 15, 2026 (91 FR 82916; docket FDA-2018-N-4845), with comments due by Feb 16, 2027, proposes not to include CJC-1295-related substances, including the form without DAC on the 503A bulks list, citing limited characterization, immunogenicity concerns for an injectable peptide, and the risk of mixing up the DAC and no-DAC forms. It is a proposal, not a final decision, and it does not make the substance an approved drug.",
       "dosingNotes": "Commonly discussed ranges vary, frequently in the microgram range and more than once daily because the effect is brief. Those figures are not a labeled dose. Verify independently.",
       "reconstitutionNotes": "Commonly discussed vial sizes include 2 mg and 5 mg. Bacteriostatic-water volumes are not standardized. This is not a reconstitution instruction.",
       "halfLifeNotes": "Commonly cited near 30 minutes. That is why it is discussed as a short pulse rather than a weekly drug. Confirm independently.",
@@ -120,7 +120,7 @@
       ],
       "summary": "A GHRH analog attached to a drug-affinity complex that binds albumin and prolongs the effect.",
       "mechanism": "The peptide stimulates GHRH receptors. The affinity complex keeps it in circulation, so growth hormone and IGF-1 can stay elevated for days after a dose rather than for minutes.",
-      "researchStatus": "Not an FDA-approved medicine. A 2006 pharmacokinetic study in people reported a half-life of about 6 to 8 days and sustained GH and IGF-1 elevation after single doses. A proposed rule that FDA scheduled for Federal Register publication on Dec 15, 2026 (docket FDA-2018-N-4845; 60-day comment period) proposes not to include CJC-1295-related substances, including the DAC form on the 503A bulks list, citing limited characterization, immunogenicity concerns for an injectable peptide, and nonclinical injection-site and genotoxicity signals. It is a proposal, not a final decision, and it does not make the substance an approved drug.",
+      "researchStatus": "Not an FDA-approved medicine. A 2006 pharmacokinetic study in people reported a half-life of about 6 to 8 days and sustained GH and IGF-1 elevation after single doses. A proposed rule published in the Federal Register on Dec 15, 2026 (91 FR 82916; docket FDA-2018-N-4845), with comments due by Feb 16, 2027, proposes not to include CJC-1295-related substances, including the DAC form on the 503A bulks list, citing limited characterization, immunogenicity concerns for an injectable peptide, and nonclinical injection-site and genotoxicity signals. It is a proposal, not a final decision, and it does not make the substance an approved drug.",
       "dosingNotes": "That study used single subcutaneous doses scaled to body weight. It was a pharmacology study, not a regimen to copy. Commonly discussed schedules vary; verify independently. This is not a recommendation.",
       "reconstitutionNotes": "Research vials are often discussed at 2 mg or 5 mg. Dilution volumes are not standardized. This is not a reconstitution instruction. Do not assume it is interchangeable with the no-DAC fragment.",
       "halfLifeNotes": "About 6 to 8 days in the 2006 pharmacokinetic study. Weekly or less frequent discussion follows from that long half-life, unlike Mod GRF 1-29.",
@@ -213,7 +213,7 @@
       ],
       "summary": "An oral, non-peptide ghrelin-receptor agonist. Included because it is discussed beside injectable secretagogues.",
       "mechanism": "It activates the ghrelin receptor and raises growth hormone and IGF-1. It is taken by mouth, so there is no vial to reconstitute.",
-      "researchStatus": "Not FDA-approved. Clinical studies have explored it for growth-hormone deficiency, older adults, and other settings. It has not become an approved drug. A proposed rule that FDA scheduled for Federal Register publication on Dec 15, 2026 (docket FDA-2018-N-4845; 60-day comment period) proposes not to include ibutamoren mesylate on the 503A bulks list, citing limited characterization, a lack of demonstrated clinical benefit for the proposed uses, and clinical safety concerns. It is a proposal, not a final decision, and it does not make the substance an approved drug.",
+      "researchStatus": "Not FDA-approved. Clinical studies have explored it for growth-hormone deficiency, older adults, and other settings. It has not become an approved drug. A proposed rule published in the Federal Register on Dec 15, 2026 (91 FR 82916; docket FDA-2018-N-4845), with comments due by Feb 16, 2027, proposes not to include ibutamoren mesylate on the 503A bulks list, citing limited characterization, a lack of demonstrated clinical benefit for the proposed uses, and clinical safety concerns. It is a proposal, not a final decision, and it does not make the substance an approved drug.",
       "dosingNotes": "Published studies have used once-daily oral doses on the order of 10 mg to 25 mg. Those are trial doses, not a suggestion. Commonly discussed ranges outside the papers vary; verify independently.",
       "reconstitutionNotes": "Not a peptide vial. It is discussed as an oral liquid or capsule. Do not treat a research liquid concentration as a labeled product.",
       "halfLifeNotes": "Long enough for once-daily oral dosing. A figure near 24 hours is commonly cited. Confirm in a primary source.",
@@ -244,14 +244,15 @@
         "Wegovy",
         "Wegovy HD",
         "Rybelsus",
-        "Wegovy pill"
+        "Wegovy pill",
+        "Glemway"
       ],
       "categories": [
         "metabolic"
       ],
       "summary": "A GLP-1 receptor agonist approved for type 2 diabetes and, in a separate product, chronic weight management.",
       "mechanism": "It slows gastric emptying, increases glucose-dependent insulin secretion, reduces glucagon, and reduces appetite. The oral tablet and the injections are different products.",
-      "researchStatus": "FDA-approved as Ozempic and Wegovy, each with its own indication and dose schedule. In March 2026, FDA approved Wegovy HD, a 7.2 mg once-weekly Wegovy injection for weight reduction and long-term maintenance in certain adults. In the US, the oral product was rebranded from Rybelsus to Ozempic tablets in May 2026; the Rybelsus brand continues outside the US. A once-daily oral Wegovy tablet (the Wegovy pill) was FDA-approved for weight management in December 2025 and authorized in the EU in July 2026. On Dec 2, 2026, FDA approved a higher-strength 25 mg Ozempic tablet (once-daily oral semaglutide) for blood-sugar control in adults with type 2 diabetes, based on the phase 3b PIONEER PLUS trial; Novo Nordisk expects US availability in January 2027. In November 2026, the phase 3 STEP Young trial in 167 children aged 6 to under 12 with obesity was published in the New England Journal of Medicine; at 68 weeks, BMI fell 13.5% with weekly semaglutide versus a 2.7% rise with placebo, with gastrointestinal effects most common. Semaglutide is not approved in the US for children under 12; the trial is not a pediatric approval.",
+      "researchStatus": "FDA-approved as Ozempic and Wegovy, each with its own indication and dose schedule. In March 2026, FDA approved Wegovy HD, a 7.2 mg once-weekly Wegovy injection for weight reduction and long-term maintenance in certain adults. In the US, the oral product was rebranded from Rybelsus to Ozempic tablets in May 2026; the Rybelsus brand continues outside the US. A once-daily oral Wegovy tablet (the Wegovy pill) was FDA-approved for weight management in December 2025 and authorized in the EU in July 2026. On Dec 2, 2026, FDA approved a higher-strength 25 mg Ozempic tablet (once-daily oral semaglutide) for blood-sugar control in adults with type 2 diabetes, based on the phase 3b PIONEER PLUS trial; Novo Nordisk expects US availability in January 2027. In November 2026, the phase 3 STEP Young trial in 167 children aged 6 to under 12 with obesity was published in the New England Journal of Medicine; at 68 weeks, BMI fell 13.5% with weekly semaglutide versus a 2.7% rise with placebo, with gastrointestinal effects most common. Semaglutide is not approved in the US for children under 12; the trial is not a pediatric approval. On Dec 17, 2026, FDA approved Glemway (semaglutide and cagrilintide), a once-weekly fixed-dose combination injection, for weight reduction and long-term maintenance in adults with obesity, or overweight with at least one weight-related condition.",
       "dosingNotes": "Labeled injectable schedules are once weekly and titrated. Ozempic labeling goes up to 2 mg weekly for diabetes. Wegovy labeling goes up to 2.4 mg weekly for weight management, and in March 2026 FDA approved a higher 7.2 mg once-weekly Wegovy dose (Wegovy HD) for certain adults. The oral product (Ozempic tablets in the US, formerly Rybelsus) is a daily tablet with its own doses. Read the current prescribing information. Unlabeled vial doses are not those products.",
       "reconstitutionNotes": "Approved injections are prefilled pens, not a lyophilized vial you mix with bacteriostatic water. Ratios discussed for research vials are not standardized and are not the labeled presentation.",
       "halfLifeNotes": "About one week, which is why the injections are weekly. The oral product is still taken daily because absorption, not half-life, limits it.",
@@ -298,18 +299,20 @@
       "name": "Cagrilintide",
       "aliases": [
         "AM833",
-        "CagriSema"
+        "CagriSema",
+        "Glemway",
+        "Cagrilintide / Semaglutide"
       ],
       "categories": [
         "metabolic"
       ],
       "summary": "A long-acting amylin analog studied alone and together with semaglutide. The combination is often called CagriSema.",
       "mechanism": "Amylin agonism slows gastric emptying and reduces appetite through a different receptor from GLP-1. Combination trials pair it with semaglutide.",
-      "researchStatus": "Investigational. Not FDA-approved as a single agent or as the combination. Novo Nordisk filed a New Drug Application for CagriSema for weight management in December 2025, and an FDA decision is expected in late 2026. In November 2026, full results of the phase 3 REDEFINE 9 trial of lower CagriSema doses were presented at ObesityWeek and published in The Lancet Diabetes & Endocrinology, reporting greater weight loss than placebo. As of Dec 10, 2026, Novo Nordisk was still awaiting the FDA decision and no approval had been announced. Filing is not approval.",
+      "researchStatus": "Novo Nordisk filed a New Drug Application for CagriSema for weight management in December 2025, and an FDA decision was expected in late 2026. In November 2026, full results of the phase 3 REDEFINE 9 trial of lower CagriSema doses were presented at ObesityWeek and published in The Lancet Diabetes & Endocrinology, reporting greater weight loss than placebo. On Dec 17, 2026, FDA approved Glemway (semaglutide and cagrilintide) subcutaneous injection, a fixed-dose combination of the GLP-1 receptor agonist semaglutide and the long-acting amylin analog cagrilintide, for weight reduction and long-term maintenance in adults with obesity, or overweight with at least one weight-related condition, used with a reduced-calorie diet and increased physical activity. In the 68-week trials FDA cited, average weight reduction was 20% with Glemway versus 3% with placebo in adults without type 2 diabetes (REDEFINE-1), and 14% versus 3% in adults with type 2 diabetes (REDEFINE-2). The approval covers the combination product; cagrilintide alone is not an FDA-approved single-agent medicine.",
       "dosingNotes": "Published trials have used once-weekly subcutaneous doses in the low milligram range, with titration. Read the trial papers for the exact arms. Commonly discussed ranges outside those papers vary; verify independently. Not a recommendation.",
-      "reconstitutionNotes": "No approved presentation. Research-vial dilutions are not standardized. This is not a reconstitution instruction.",
+      "reconstitutionNotes": "The approved Glemway product is a subcutaneous injection, not a research vial for reconstitution. Research-vial dilutions are not standardized. This is not a reconstitution instruction.",
       "halfLifeNotes": "Designed for once-weekly dosing. Use the papers rather than a forum half-life.",
-      "safetyNotes": "Gastrointestinal effects are expected from this class. Long-term safety is still a trial question. Not medical advice."
+      "safetyNotes": "Gastrointestinal effects are expected from this class. FDA says Glemway's safety findings were generally consistent with other GLP-1 receptor agonists; the most commonly reported side effects were nausea, diarrhea, vomiting, headache, fatigue, hair loss, and dizziness. Glemway's labeling carries a boxed warning about thyroid C-cell tumors and should not be used by people with a personal or family history of medullary thyroid cancer or with Multiple Endocrine Neoplasia syndrome type 2. Warnings and precautions include pancreatitis, gallbladder disease, kidney problems from dehydration, low blood sugar when combined with insulin or sulfonylureas, serious allergic reactions, diabetic retinopathy, pulmonary aspiration during general anesthesia or deep sedation, and non-arteritic anterior ischemic optic neuropathy (NAION). Cardiovascular outcomes have not been prospectively evaluated for Glemway. Not medical advice."
     },
     {
       "id": "survodutide",
@@ -528,7 +531,7 @@
       ],
       "summary": "A linear alpha-MSH analog. The approved product is a clinician-administered implant for erythropoietic protoporphyria.",
       "mechanism": "It increases melanin and is used, under supervision, to reduce photosensitivity in erythropoietic protoporphyria. It is not melanotan II and it is not a home injectable.",
-      "researchStatus": "FDA-approved as Scenesse for erythropoietic protoporphyria. The implant is placed by a trained professional.",
+      "researchStatus": "FDA-approved as Scenesse for erythropoietic protoporphyria. The implant is placed by a trained professional. On Dec 16, 2026, CLINUVEL reported topline results from the CUV105 vitiligo study: SCENESSE added to narrowband UVB (NB-UVB) therapy did not provide a statistically significant benefit over NB-UVB alone. Vitiligo is not an approved use.",
       "dosingNotes": "The labeled product is a 16 mg implant about every two months, given in a clinic. That is not a vial dose and not a tanning regimen.",
       "reconstitutionNotes": "There is no patient reconstitution. Research vials sold as melanotan I are not the Scenesse implant.",
       "halfLifeNotes": "The implant is designed to release the drug over time. The dosing interval is about 60 days in labeling.",
@@ -546,7 +549,7 @@
       ],
       "summary": "A short fragment of kisspeptin, a hormone that stimulates GnRH release.",
       "mechanism": "Kisspeptin neurons drive the reproductive axis. The 10-amino-acid fragment has been used in clinical research on hormone pulses, puberty, and reproductive function.",
-      "researchStatus": "An investigational and research tool. Not an FDA-approved therapeutic. A proposed rule that FDA scheduled for Federal Register publication on Dec 15, 2026 (docket FDA-2018-N-4845; 60-day comment period) proposes not to include kisspeptin-10 on the 503A bulks list, citing limited characterization, immunogenicity concerns for an injectable peptide, and a lack of safety data for the proposed use. It is a proposal, not a final decision, and it does not make the substance an approved drug.",
+      "researchStatus": "An investigational and research tool. Not an FDA-approved therapeutic. A proposed rule published in the Federal Register on Dec 15, 2026 (91 FR 82916; docket FDA-2018-N-4845), with comments due by Feb 16, 2027, proposes not to include kisspeptin-10 on the 503A bulks list, citing limited characterization, immunogenicity concerns for an injectable peptide, and a lack of safety data for the proposed use. It is a proposal, not a final decision, and it does not make the substance an approved drug.",
       "dosingNotes": "Published infusions and injections use study-specific amounts, often intravenous. Those protocols are not a home dose. Commonly discussed ranges vary; verify independently.",
       "reconstitutionNotes": "Research vials are a different setting from a controlled infusion study. Dilution is not standardized. This is not a reconstitution instruction.",
       "halfLifeNotes": "Short. Study schedules are often infusions or brief injections, not a weekly depot.",
@@ -601,7 +604,7 @@
       ],
       "summary": "A modified fragment of human growth hormone covering residues 176-191, studied for fat metabolism.",
       "mechanism": "The fragment was designed to keep a lipolytic region of growth hormone without the growth-promoting effects of the full hormone. Trial results did not turn it into an approved obesity drug. It is not identical to unmodified fragment 176-191.",
-      "researchStatus": "Not FDA-approved. Obesity and cartilage studies exist. It has also drawn regulatory warnings when sold as a supplement. A proposed rule that FDA scheduled for Federal Register publication on Dec 15, 2026 (docket FDA-2018-N-4845; 60-day comment period) proposes not to include AOD-9604 on the 503A bulks list, citing limited characterization of the substance, immunogenicity concerns for an injectable peptide, and nonclinical safety signals (bone effects in rats, possible liver effects in monkeys, and equivocal genotoxicity results). It is a proposal, not a final decision, and it does not make the substance an approved drug.",
+      "researchStatus": "Not FDA-approved. Obesity and cartilage studies exist. It has also drawn regulatory warnings when sold as a supplement. A proposed rule published in the Federal Register on Dec 15, 2026 (91 FR 82916; docket FDA-2018-N-4845), with comments due by Feb 16, 2027, proposes not to include AOD-9604 on the 503A bulks list, citing limited characterization of the substance, immunogenicity concerns for an injectable peptide, and nonclinical safety signals (bone effects in rats, possible liver effects in monkeys, and equivocal genotoxicity results). It is a proposal, not a final decision, and it does not make the substance an approved drug.",
       "dosingNotes": "Trial doses should be read from the papers. Commonly discussed daily microgram or milligram ranges vary; verify independently. Not a recommendation.",
       "reconstitutionNotes": "Research vials are often listed at 2 mg or 5 mg. Oral and injectable forms are both discussed and are not interchangeable. Dilution is not standardized.",
       "halfLifeNotes": "Often discussed as a daily compound. A precise half-life should come from a paper, not a product page.",
@@ -658,7 +661,7 @@
       ],
       "summary": "A thymic peptide used in several countries as an immune modulator, including for chronic hepatitis B.",
       "mechanism": "It is thought to support T-cell and dendritic-cell function. It is not thymosin beta-4 and not TB-500.",
-      "researchStatus": "Marketed as Zadaxin in a number of countries. It is not an FDA-approved drug in the United States. A proposed rule that FDA scheduled for Federal Register publication on Dec 15, 2026 (docket FDA-2018-N-4845; 60-day comment period) proposes not to include thymosin alpha-1 on the 503A bulks list, citing immunogenicity concerns for an injectable peptide, open formulation questions, and nonclinical data too limited to judge safety; the review also notes that most clinical studies found it well tolerated. It is a proposal, not a final decision, and it does not make the substance an approved drug.",
+      "researchStatus": "Marketed as Zadaxin in a number of countries. It is not an FDA-approved drug in the United States. A proposed rule published in the Federal Register on Dec 15, 2026 (91 FR 82916; docket FDA-2018-N-4845), with comments due by Feb 16, 2027, proposes not to include thymosin alpha-1 on the 503A bulks list, citing immunogenicity concerns for an injectable peptide, open formulation questions, and nonclinical data too limited to judge safety; the review also notes that most clinical studies found it well tolerated. It is a proposal, not a final decision, and it does not make the substance an approved drug.",
       "dosingNotes": "Zadaxin labeling outside the United States describes 1.6 mg subcutaneously, often twice a week in hepatitis B regimens. That is foreign product labeling, not a US approval and not a suggestion to import or compound it.",
       "reconstitutionNotes": "Zadaxin is supplied as a 1.6 mg lyophilized vial with its own diluent directions. Other vials are not that product. Follow a real package insert only for that product, and do not invent a ratio here.",
       "halfLifeNotes": "The foreign label uses an intermittent subcutaneous schedule rather than a daily one. Confirm the interval in the current package insert.",
@@ -731,7 +734,7 @@
       ],
       "summary": "An investigational GLP-1 receptor antagonist from Amylyx Pharmaceuticals, studied for post-bariatric hypoglycemia.",
       "mechanism": "It blocks the GLP-1 receptor on pancreatic beta cells instead of activating it. After gastric bypass, an exaggerated GLP-1 response can drive excess insulin and low blood sugar; blocking that signal is meant to blunt it. It works in the opposite direction from semaglutide or tirzepatide and is not a weight-loss drug.",
-      "researchStatus": "Investigational. Not FDA-approved. In November 2026, Amylyx reported the 78-participant phase 3 LUCIDITY trial in post-bariatric hypoglycemia after Roux-en-Y gastric bypass: it met its primary endpoint, cutting the rate of Level 2 and 3 hypoglycemic events by 55% versus placebo over 16 weeks. FDA has granted Breakthrough Therapy and Orphan Drug designations, and Amylyx has said it plans an NDA submission by the end of 2026.",
+      "researchStatus": "Investigational. Not FDA-approved. In November 2026, Amylyx reported the 78-participant phase 3 LUCIDITY trial in post-bariatric hypoglycemia after Roux-en-Y gastric bypass: it met its primary endpoint, cutting the rate of Level 2 and 3 hypoglycemic events by 55% versus placebo over 16 weeks. FDA has granted Breakthrough Therapy and Orphan Drug designations, and On Dec 18, 2026, Amylyx announced that it had submitted a New Drug Application to FDA for avexitide for adults with post-bariatric hypoglycemia. A submission is not an approval, and it remains investigational.",
       "dosingNotes": "No approved label in the US. The trial used a fixed once-daily subcutaneous regimen; details belong in the sponsor's publications. This is not a dose for you and not a recommendation.",
       "reconstitutionNotes": "No approved product. Research-vial versions, if any, are not the trial drug. This is not a reconstitution instruction.",
       "halfLifeNotes": "Phase 3 used once-daily injection. A precise human half-life should come from the sponsor's publications.",
@@ -796,6 +799,38 @@
       "reconstitutionNotes": "Not a peptide vial and not a product for reconstitution. Caliway's trials use a ready-to-use injectable solution. The company has warned that online offers to sell CBL-514 are unauthorized.",
       "halfLifeNotes": "A human half-life for labeled use is not established; this is still an investigational drug. Confirm any cited figure in a primary source.",
       "safetyNotes": "Still investigational. Caliway has reported mostly mild-to-moderate injection-site reactions in completed trials and no drug-related serious adverse events in the CBL-0202DD Dercum's Phase 2 readout. That is not a completed safety review and not approval. Do not buy or use unauthorized products sold as CBL-514. Not medical advice."
+    },
+    {
+      "id": "ray1225",
+      "name": "RAY1225",
+      "aliases": [],
+      "categories": [
+        "metabolic"
+      ],
+      "summary": "An investigational dual GLP-1 and GIP receptor agonist from Raynovent, designed for dosing once every two weeks.",
+      "mechanism": "It activates both the GLP-1 and GIP receptors, with GLP-1 receptor signaling described as biased toward cAMP signaling over beta-arrestin recruitment. It is in the same incretin class as tirzepatide but is a different molecule.",
+      "researchStatus": "Investigational. Not FDA-approved, and not approved in the US. Raynovent is developing it in China for obesity and other metabolic diseases. On Dec 21, 2026, AbbVie announced an exclusive licensing agreement with Raynovent for its investigational GLP-1/GIP dual agonists, including RAY1225, covering rights outside mainland China, Hong Kong, Macao, and Taiwan. AbbVie reported topline results from the completed phase 3 REBUILDING-2 study in Chinese adults with overweight or obesity: at 52 weeks with once-every-two-week dosing, mean body-weight reductions from baseline were 13.02%, 19.21%, and 22.24% with the 3 mg, 6 mg, and 9 mg doses, versus 1.79% with placebo. It is also being evaluated in phase 3 studies in type 2 diabetes in China. A license is not an approval.",
+      "dosingNotes": "No approved label. The phase 3 study used once-every-two-week subcutaneous doses of 3 mg, 6 mg, or 9 mg. Those are trial doses, not a recommendation. This is not a dose for you.",
+      "reconstitutionNotes": "No approved product. Research-vial versions, if any, are not the trial drug. This is not a reconstitution instruction.",
+      "halfLifeNotes": "AbbVie describes an approximately 10-day half-life, which supports once-every-two-week dosing, with the potential for monthly maintenance dosing.",
+      "safetyNotes": "In REBUILDING-2, the most common adverse events were gastrointestinal and mostly mild to moderate. AbbVie reported vomiting in 3.1% and 21.7%, nausea in 10.0% and 24.8%, and diarrhea in 15.6% and 30.4% of participants at the 3 mg and 9 mg doses, respectively, and said no participants discontinued because of gastrointestinal events in any RAY1225 group. Unapproved. Not medical advice."
+    },
+    {
+      "id": "pemvidutide",
+      "name": "Pemvidutide",
+      "aliases": [
+        "ALT-801"
+      ],
+      "categories": [
+        "metabolic"
+      ],
+      "summary": "An investigational balanced 1:1 glucagon and GLP-1 dual receptor agonist from Altimmune, studied in serious liver diseases and alcohol use disorder.",
+      "mechanism": "GLP-1 receptor activity reduces appetite and affects glucose; glucagon receptor activity is studied for liver fat and energy use. It is not survodutide, mazdutide, or retatrutide.",
+      "researchStatus": "Investigational. Not FDA-approved. Altimmune is studying it in metabolic dysfunction-associated steatohepatitis (MASH), where a phase 3 PERFORMA trial is ongoing, and in alcohol use disorder. On Dec 21, 2026, Altimmune announced that FDA granted pemvidutide Breakthrough Therapy designation for alcohol use disorder, which the company called the first such designation in that condition and the second for pemvidutide after MASH. FDA based the designation on topline results from the phase 2 RECLAIM trial, reported in July 2026, in which pemvidutide met the primary endpoint: at Week 24, heavy drinking days fell by 4.20 days per week from baseline versus 2.75 days with placebo. Breakthrough Therapy designation is not an approval.",
+      "dosingNotes": "No approved label. RECLAIM randomized about 100 adults with alcohol use disorder and BMI over 25 to 2.4 mg pemvidutide or placebo once weekly for 24 weeks, with behavioral intervention. That is a trial dose, not a recommendation. This is not a dose for you.",
+      "reconstitutionNotes": "No approved product. Research-vial versions, if any, are not the trial drug. This is not a reconstitution instruction.",
+      "halfLifeNotes": "Trial designs use once-weekly dosing. A precise half-life should come from the sponsor's publications.",
+      "safetyNotes": "Altimmune described a generally favorable safety and tolerability profile in RECLAIM. Gastrointestinal effects are expected from the GLP-1 class. Unapproved. Not medical advice."
     }
   ]
 }
