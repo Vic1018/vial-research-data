@@ -1,0 +1,14 @@
+# Hash-pinned wheels for signing and verifying catalog.json on ubuntu-24.04
+# x86_64 with CPython 3.12. Hashes are the PyPI SHA-256 digests of the
+# manylinux / universal wheels pip may select for that platform.
+# Install: pip install --require-hashes --only-binary=:all: -r scripts/requirements-signing.txt
+
+cryptography==43.0.0 \
+    --hash=sha256:3d9a1eca329405219b605fac09ecfc09ac09e595d6def650a437523fcd08dd22 \
+    --hash=sha256:9a8d6802e0825767476f62aafed40532bd435e8a5f7d23bd8b4f5fd04cc80ecf \
+    --hash=sha256:299d3da8e00b7e2b54bb02ef58d73cd5f55fb31f33ebbf33bd00d9aa6807df7e \
+    --hash=sha256:cb013933d4c127349b3948aa8aaf2f12c0353ad0eccd715ca789c8a0f671646f
+cffi==2.1.1 \
+    --hash=sha256:c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf
+pycparser==3.12 \
+    --hash=sha256:a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e

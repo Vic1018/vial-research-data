@@ -1,0 +1,104 @@
+name: Sign catalog
+
+# Signs catalog.json with the Vial catalog Ed25519 key (repo Actions secret
+# VIAL_CATALOG_SIGNING_KEY) and verifies the result against the public key the
+# app embeds. The sign job is read-only and uploads catalog.json.sig.
+# A separate job, only on main, downloads that artifact, re-verifies it, and
+# commits catalog.json.sig only if the bytes changed.
+# Never use pull_request or pull_request_target here: forks must not reach the secret.
+on:
+  push:
+    branches: [main, "ci/**"]
+    paths:
+      - catalog.json
+      - scripts/**
+      - .github/workflows/sign-catalog.yml
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: sign-catalog-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sign:
+    if: github.repository == 'Vic1018/vial-research-data'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    env:
+      # ResearchCatalogTrust.publicKeyBase64 in Vic1018/vial-peptide-tracker (fingerprint d5e99342).
+      VIAL_CATALOG_PUBLIC_KEY: u0ceawv+PxWJRkWRzngYSJ0RCUXtig0v/MNoJFXChUs=
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+
+      - name: Install pinned signing dependencies
+        run: |
+          python3.12 -c 'import sys; assert sys.version_info[:2] == (3, 12), sys.version'
+          python3.12 -m venv "$RUNNER_TEMP/sign-venv"
+          "$RUNNER_TEMP/sign-venv/bin/python" -m pip install --require-hashes --only-binary=:all: --disable-pip-version-check -r scripts/requirements-signing.txt
+
+      - name: Sign catalog.json
+        env:
+          VIAL_CATALOG_SIGNING_KEY: ${{ secrets.VIAL_CATALOG_SIGNING_KEY }}
+        run: |
+          "$RUNNER_TEMP/sign-venv/bin/python" scripts/sign-catalog.py --catalog catalog.json
+
+      - name: Verify signature against the app public key
+        run: |
+          "$RUNNER_TEMP/sign-venv/bin/python" scripts/verify-catalog.py --catalog catalog.json --signature catalog.json.sig
+
+      - name: Upload signature
+        uses: actions/upload-artifact@65c4c4a1ddee5b72f698fdd19549f0f0fb45cf08 # v4.6.0
+        with:
+          name: catalog-signature
+          path: catalog.json.sig
+          if-no-files-found: error
+
+  commit:
+    needs: sign
+    if: github.repository == 'Vic1018/vial-research-data' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    env:
+      # ResearchCatalogTrust.publicKeyBase64 in Vic1018/vial-peptide-tracker (fingerprint d5e99342).
+      VIAL_CATALOG_PUBLIC_KEY: u0ceawv+PxWJRkWRzngYSJ0RCUXtig0v/MNoJFXChUs=
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: true
+
+      - name: Download signature
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: catalog-signature
+          path: .
+
+      - name: Install pinned verification dependencies
+        run: |
+          python3.12 -c 'import sys; assert sys.version_info[:2] == (3, 12), sys.version'
+          python3.12 -m venv "$RUNNER_TEMP/sign-venv"
+          "$RUNNER_TEMP/sign-venv/bin/python" -m pip install --require-hashes --only-binary=:all: --disable-pip-version-check -r scripts/requirements-signing.txt
+
+      - name: Re-verify signature against the app public key
+        run: |
+          "$RUNNER_TEMP/sign-venv/bin/python" scripts/verify-catalog.py --catalog catalog.json --signature catalog.json.sig
+
+      - name: Commit signature if changed
+        run: |
+          if git diff --quiet -- catalog.json.sig; then
+            echo "catalog.json.sig already current"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.json.sig
+          git commit -m "Sign catalog"
+          git push origin HEAD:main
